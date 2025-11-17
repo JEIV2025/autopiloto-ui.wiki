@@ -6,7 +6,7 @@ UI - Desarrollada en React.js y Tailwind.
 
 ## Indice
 
-* [Navegacion](url)
+* [Navegacion](Navegacion)
 * [Panel de control](url)
 * [Mision](url)
 * [Guardar/Cargar](url)
